@@ -1,0 +1,7 @@
+<h2>Videojuegos</h2>
+<ul>
+    <li *ngFor="let juego of juegos">
+        <strong>Nombre: {{juego.nombre}}</strong> | {{juego.genero}}
+        <span *ngIf="juego.favorito">⭐</span>
+    </li>
+</ul>
